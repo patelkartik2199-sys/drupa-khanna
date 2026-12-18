@@ -1,1 +1,2 @@
-Preview: deploy as static Other framework. All pages noindex and robots disallow intentionally. Before launch remove noindex, allow crawling, add sitemap URL to robots, verify canonical domain, replace temporary wordmark with official logo, add verified social URLs and sameAs, approve legal pages and program copy, verify WhatsApp/email/hours. No backend. Existing source paths retained where known.
+V7 preview. Upload extracted contents to Vercel/GitHub. Preview noindex and robots block; remove both before production. Forms open WhatsApp, not WordPress backend. Elementor widgets converted to static HTML; review original copy and image placement before launch. Missing media: []
+Unsupported widgets: Counter({'elementskit-video': 4})
