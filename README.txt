@@ -1,2 +1,1 @@
-V7 preview. Upload extracted contents to Vercel/GitHub. Preview noindex and robots block; remove both before production. Forms open WhatsApp, not WordPress backend. Elementor widgets converted to static HTML; review original copy and image placement before launch. Missing media: []
-Unsupported widgets: Counter({'elementskit-video': 4})
+Upload ALL extracted files and folders to the GitHub repository root, including media/2025 and media/2026. Vercel framework: Other; no build command; output directory: repository root. Image and stylesheet paths are relative to each page. Preview remains noindex.
